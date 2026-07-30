@@ -1,0 +1,45 @@
+Tic tac toe is a common game which involves usually involes in 2 players ,x and o
+
+In order to win this game ,you need to let your selected player ,either x or o to be connected:vertically, horizontally or diagonally
+
+For example ,in this case below ,x wins:
+
+x x x
++ + o 
++ o o
+
+You will have to put in coordinate, ranging from 1-3 ,ex:1,1 for the top left corner ,which the first number means the column ,and the second means the row. I will give you this map to explain this clearly:
+
+0 1 2 3
+1 + + +
+2 + + + 
+3 + + + 
+
+井字棋是一种常见的游戏，通常由两名玩家（x 和 o）进行。
+要赢得这个游戏，你需要让你的玩家（x 或 o）的棋子连成线：垂直、水平或对角线。
+例如，在下面的例子中，x 获胜：
+
+x x x
++ + o 
++ o o
+
+你需要输入 1 到 3 之间的坐标，例如：左上角的坐标为 1,1。第一个数字表示列，第二个数字表示行。我将提供以下地图来更清楚地解释：
+
+0 1 2 3
+1 + + +
+2 + + + 
+3 + + + 
+@
+update log:
+v1.0:
+- basic tic tac toe with major logic bug :the player can literally enter a coordinate and stole the opponent's piece
+- very weak(random) AI algorithms
+- no "tie" situation 
+- no instructions ,need to manually explain everything
+v1.5:
+- fixed the critcial logic bug
+- add a tie status
+- add a instructions ,english and chinese
+v2.0:
+- 3 tier of difficulty ,easy is the same(random) ,medium , the AI would intentionally block the player ,and hard is basically impossible to beat 
+- occasioanlly occurs small silent bug
